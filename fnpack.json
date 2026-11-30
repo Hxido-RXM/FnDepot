@@ -497,6 +497,22 @@
               "size": 15636028
             }
           }
+        },
+        "1.0.261020": {
+          "changelog": "自动构建：CloudDrive 1.2.1",
+          "updated_at": "2026-11-30T13:27:13Z",
+          "packages": {
+            "x86": {
+              "download_url": "https://github.com/Hxido-RXM/FnDepot/releases/download/CloudDrive-1.0.261020/CloudDrive-1.0.261020-x86.fpk",
+              "sha256": "a2db4182a7f74405bbff5c5f1ce736dc9f63a448137afe0c13f6a2b363fcbc0f",
+              "size": 37688786
+            },
+            "arm": {
+              "download_url": "https://github.com/Hxido-RXM/FnDepot/releases/download/CloudDrive-1.0.261020/CloudDrive-1.0.261020-arm.fpk",
+              "sha256": "521d237a20d1738e11d8d0dece08a3eb9cccc8c3dbe2268bfd26d5212f02211e",
+              "size": 35331644
+            }
+          }
         }
       }
     },
