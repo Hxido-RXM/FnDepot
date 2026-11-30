@@ -1217,6 +1217,22 @@
               "size": 4933712
             }
           }
+        },
+        "1.0.261022": {
+          "changelog": "自动构建：Tomato 2.5.0",
+          "updated_at": "2026-11-30T14:57:11Z",
+          "packages": {
+            "x86": {
+              "download_url": "https://github.com/Hxido-RXM/FnDepot/releases/download/Tomato-1.0.261022/Tomato-1.0.261022-x86.fpk",
+              "sha256": "685f2722c82338341dee68df1c84dac205c3161eacc181049a1424dec21234dc",
+              "size": 5067792
+            },
+            "arm": {
+              "download_url": "https://github.com/Hxido-RXM/FnDepot/releases/download/Tomato-1.0.261022/Tomato-1.0.261022-arm.fpk",
+              "sha256": "4ebe5a59017980d5f689e9ae2847f3a725c2a37f6d15ae7a7b0e821e83053ece",
+              "size": 4970302
+            }
+          }
         }
       }
     },
