@@ -897,6 +897,22 @@
               "size": 23865669
             }
           }
+        },
+        "1.0.261020": {
+          "changelog": "自动构建：Navidrome 0.65.0",
+          "updated_at": "2026-11-30T14:30:36Z",
+          "packages": {
+            "x86": {
+              "download_url": "https://github.com/Hxido-RXM/FnDepot/releases/download/Navidrome-1.0.261020/Navidrome-1.0.261020-x86.fpk",
+              "sha256": "47a5ee1d480e26d819403f97c68e5c199cd4c7743bf3cbca13c6270d6620f557",
+              "size": 27114943
+            },
+            "arm": {
+              "download_url": "https://github.com/Hxido-RXM/FnDepot/releases/download/Navidrome-1.0.261020/Navidrome-1.0.261020-arm.fpk",
+              "sha256": "3a094d873b70e1795d8e138d3ce27fba8b444eb18626b63129deb1e42e52b65b",
+              "size": 25460138
+            }
+          }
         }
       }
     },
