@@ -997,6 +997,22 @@
               "size": 31557765
             }
           }
+        },
+        "1.0.261024": {
+          "changelog": "自动构建：Ntfy 2.38.3",
+          "updated_at": "2026-11-30T14:32:04Z",
+          "packages": {
+            "x86": {
+              "download_url": "https://github.com/Hxido-RXM/FnDepot/releases/download/Ntfy-1.0.261024/Ntfy-1.0.261024-x86.fpk",
+              "sha256": "ad2997ad737edcdfe12b58bbef83d77334bfbed840d26901553544679c9dcf3f",
+              "size": 33025080
+            },
+            "arm": {
+              "download_url": "https://github.com/Hxido-RXM/FnDepot/releases/download/Ntfy-1.0.261024/Ntfy-1.0.261024-arm.fpk",
+              "sha256": "7a391d2d5a0526f1202f645863ebc3d920f95491071564ca7b5850ea97b2b622",
+              "size": 31580099
+            }
+          }
         }
       }
     },
